@@ -1,0 +1,12 @@
+# 22 Apartments for Rent in ZIP 72002 (Bryant area) Under $2,000
+
+> Apartments for Rent in ZIP 72002 (Bryant area) Under $2,000: 22 listings, from $1,006. Median $1,515/mo. Prices in USD per month. Figures from active…
+
+## Key findings
+
+1. What is the median rent of apartments for rent in ZIP 72002 (Bryant area) under $2,000? There are 22 apartments for rent in ZIP 72002 (Bryant area) under $2,000 today. The median rent is $1,515 per month; 8 in 10 are between $1,134 and $1,700. Per sq ft: $1.20.
+2. How many apartments for rent in ZIP 72002 (Bryant area) under $2,000 are there? 22 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/bryant-ar/72002/under-2000](https://www.aptologia.com/us/rent/bryant-ar/72002/under-2000)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

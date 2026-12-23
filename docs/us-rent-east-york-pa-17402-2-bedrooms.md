@@ -1,0 +1,12 @@
+# 36 2-Bedroom Apartments for Rent in ZIP 17402 (East York area)
+
+> 2-Bedroom Apartments for Rent in ZIP 17402 (East York area): 36 listings, from $1,290. Median $1,630/mo. Prices in USD per month. Figures from active…
+
+## Data summary
+
+1. How many 2-bedroom apartments for rent in ZIP 17402 (East York area) are there? 36 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 2-bedroom apartments for rent in ZIP 17402 (East York area)? There are 36 2-bedroom apartments for rent in ZIP 17402 (East York area) today. The median rent is $1,630 per month; 8 in 10 are between $1,326 and $2,100.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/east-york-pa/17402/2-bedrooms](https://www.aptologia.com/us/rent/east-york-pa/17402/2-bedrooms)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
